@@ -1,7 +1,7 @@
 # 🗂️ Projects & Additional Experience
 
 A collection of university projects, coursework, and additional skills 
-not listed on my CV — demonstrating my broader technical background 
+not listed on my CV - demonstrating my broader technical background 
 beyond QA Engineering.
 
 ---
