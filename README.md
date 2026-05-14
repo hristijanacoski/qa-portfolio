@@ -5,6 +5,11 @@ not listed on my CV - demonstrating my broader technical background
 beyond QA Engineering.
 
 ---
+## 🔗 Featured Repositories
+
+| Repo | Description | Tech |
+|---|---|---|
+| [Playwright POM Framework](https://github.com/hristijanacoski/PlayWrightPageObjectModeling) | Automated UI tests with Page Object Model, TypeScript & CI/CD | Playwright, TypeScript, GitHub Actions, Jenkins |
 
 ## 💻 Development Projects
 
